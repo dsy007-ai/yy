@@ -1,0 +1,5 @@
+{
+  "name": "Screen Swap AI",
+  "description": "An AI-powered tool to replace screen content in photos with uploaded slides or images, preserving perspective and lighting.",
+  "requestFramePermissions": []
+}
